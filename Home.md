@@ -7,8 +7,11 @@ de los pedidos se encuentra almacenada en ficheros con el siguiente formato:
 ***
 
 3
+<br>
 3 Futech Mi_primera_tablet 2 7.95
+<br>
 1 El_general_en_su_laberinto Gabriel_García_Márquez 23.50
+<br>
 2 Carne_picada 1 4.56
 
 ***
