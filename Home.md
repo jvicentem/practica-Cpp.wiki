@@ -3,10 +3,10 @@
 Descripción
 Una cadena de hipermercados quiere procesar los tickets de los clientes. La información
 de los pedidos se encuentra almacenada en ficheros con el siguiente formato:
-> 3
-> 3 Futech Mi_primera_tablet 2 7.95
-> 1 El_general_en_su_laberinto Gabriel_García_Márquez 23.50
-> 2 Carne_picada 1 4.56
+`3`
+`3 Futech Mi_primera_tablet 2 7.95`
+`1 El_general_en_su_laberinto Gabriel_García_Márquez 23.50`
+`2 Carne_picada 1 4.56`
 La primera linea indica el número de ítems en la lista. Las siguientes contienen la
 información de los diferentes ítems. El primer campo indica de qué tipo de item se trata (1:
 libros; 2: supermercado; 3: juguetes). Cada tipo de item lleva asociados campos diferentes.
