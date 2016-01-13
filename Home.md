@@ -17,13 +17,16 @@ de los pedidos se encuentra almacenada en ficheros con el siguiente formato:
 ***
 
 La primera linea indica el número de ítems en la lista. Las siguientes contienen la
-información de los diferentes ítems. El primer campo indica de qué tipo de item se trata (1:
-libros; 2: supermercado; 3: juguetes). Cada tipo de item lleva asociados campos diferentes.
-• Si el item es un libro, a continuacion del tipo aparece el titulo del libro, el nombre
+información de los diferentes ítems. El primer campo indica de qué tipo de ítem se trata (1:
+libros; 2: supermercado; 3: juguetes). Cada tipo de ítem lleva asociados campos diferentes.
+
+• Si el ítem es un libro, a continuación del tipo aparece el titulo del libro, el nombre
 del autor y el precio.
-• Si el item es un producto del supermercado, a continuacion del tipo aparece el
+
+• Si el ítem es un producto del supermercado, a continuación del tipo aparece el
 nombre del producto, la cantidad y el precio.
-• Si el item es un juguete, a continuacion del tipo aparece la marca, el nombre del
+
+• Si el ítem es un juguete, a continuación del tipo aparece la marca, el nombre del
 juguete, la cantidad y el precio.
 
 Todos los precios aparecen sin IVA. Cada tipo de producto tiene un IVA distinto. Los
@@ -40,7 +43,7 @@ proporcionará un método pvp (que debe poderse usar de forma polimórfica).
 
 * Devolver un string con toda la información del pedido y el total al final (un ticket
 de compra). Este string contedrá una línea por item, más una última línea con el
-total de la compra. Los items se representan de la siguiente forma:
+total de la compra. Los ítems se representan de la siguiente forma:
 o Libros: <titulo> <pvp>
 o Supermercado: <cantidad> <nombre producto> <pvp por unidad>
 o Juguetes: <cantidad> <modelo> <pvp por unidad>
