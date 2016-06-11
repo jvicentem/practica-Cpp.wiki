@@ -1,4 +1,4 @@
-# Práctica C++
+# Procesamiento de tickets de compra
 
 Descripción
 Una cadena de hipermercados quiere procesar los tickets de los clientes. La información
